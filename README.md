@@ -12,7 +12,7 @@
 >
 > **Future architecture learning will focus on:**
 >
-> - **Staff TPM Architecture Mastery:** Structured architecture drills covering distributed systems, scalability, resilience, cloud infrastructure, and AI.
+> - **Architecture Drills:** Structured architecture drills covering distributed systems, scalability, resilience, cloud infrastructure, and AI.
 > - **Domain-Specific Engineering:** Independently scoped financial-services use cases, including payments, trading, brokerage, and other enterprise domains.
 > - **Targeted Prototyping:** Small implementations designed to validate specific architectural decisions and trade-offs.
 >
